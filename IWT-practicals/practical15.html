@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pseudo Classes and Elements</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #dbeafe, #ede9fe);
+    color: #172554;
+}
+
+header {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1::after {
+    content: " ✦";
+    color: #facc15;
+}
+
+nav {
+    background: #2563eb;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #facc15;
+    text-decoration: underline;
+}
+
+.container {
+    padding: 30px 6%;
+    min-height: 65vh;
+}
+
+h2::before {
+    content: "★ ";
+    color: #2563eb;
+}
+
+.intro {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    font-size: 17px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+.intro::first-letter {
+    font-size: 35px;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #dbeafe;
+}
+
+.card:nth-child(2) {
+    border: 3px solid #2563eb;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #172554;
+}
+
+input {
+    padding: 12px;
+    border: 2px solid #94a3b8;
+    border-radius: 6px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+    background: #eff6ff;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+footer::before {
+    content: "© ";
+    color: #facc15;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My Website</h1>
+    <p>Learning CSS Pseudo-Classes and Pseudo-Elements</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <section id="about">
+        <h2>About Us</h2>
+        <div class="intro">
+            CSS makes websites attractive and interactive.
+            Pseudo-classes style elements in special states,
+            while pseudo-elements style specific parts of elements.
+        </div>
+    </section>
+
+    <section id="courses">
+        <h2>Our Courses</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>HTML</h3>
+                <p>Learn webpage structure and basic elements.</p>
+                <button>Explore</button>
+            </div>
+
+            <div class="card">
+                <h3>CSS</h3>
+                <p>Learn styling, layouts and animations.</p>
+                <button>Explore</button>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>Learn interactive website development.</p>
+                <button>Explore</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <input type="text" placeholder="Enter your name">
+        <button>Submit</button>
+    </section>
+
+</div>
+
+<footer>
+    All Rights Reserved | My Website
+</footer>
+
+</body>
+</html>

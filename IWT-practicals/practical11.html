@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title><style>
+  /* Universal Selector */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        } /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+            color: #333;
+        }  /* Header */
+        header {
+            width: 100%;
+            height: 100px;
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        } header h1 {
+            color: white;
+            font-size: 32px;
+        }
+
+        /* Main Layout */
+        .container {
+            display: flex;
+            width: 100%;
+            min-height: calc(100vh - 160px);
+        }
+ /* Left Sidebar */
+        .sidebar {
+            width: 30%;
+            background-color: #1e3a5f;
+            color: white;
+            padding: 35px;
+        }    .sidebar h2 {
+            color: white;
+            margin-bottom: 20px;
+        } .sidebar p {
+            color: white;
+            font-size: 17px;
+            line-height: 2;
+        }   .sidebar ul {
+            margin-left: 20px;
+            line-height: 2.5;
+           /* Right Content */
+        .profile {
+            width: 70%;
+            background-color: white;
+            padding: 35px;
+        }   /* Class Selector */
+        .highlight {
+            color: green;
+            font-weight: bold;
+        }     /* ID Selector */
+        #student {
+            color: purple;
+            font-size: 26px;
+        }
+   /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid blue;
+            padding: 12px;
+            width: 100%;
+        }input[type="text"] {
+            border: 2px solid gray;
+            padding: 12px;
+            width: 100%;
+        }/* Combined Selector */
+        .profile p {
+            font-size: 17px;
+            line-height: 2;
+        }h2, h3 {
+            color: darkred;
+            margin-bottom: 15px;
+        }  /* Specificity */
+        p {  color: black;  }.special {
+            color: orange;
+        }#unique {
+            color: red;
+        }  /* Inheritance */
+        section {
+            color: darkgreen;
+            font-size: 18px;
+        }section p {
+            color: inherit;
+        }  /* Form */
+        form {
+            width: 80%;
+            margin-top: 15px;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 12px 30px;
+            border: none;    cursor: pointer;
+        }  /* Footer */
+        footer {
+            width: 100%;
+            height: 60px;
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }/* Responsive Design */
+        @media screen and (max-width: 700px) {
+            .container {
+                flex-direction: column;
+            }  .sidebar, .profile {
+                width: 100%;
+            }  form {
+                width: 100%;
+            }
+        }  </style>
+</head><body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>STUDENT PROFILE</h1>
+        <p style="color:white;">
+            Welcome to My Personal Profile
+        </p>
+    </header>
+
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+  <!-- LEFT SIDEBAR -->
+        <aside class="sidebar"><h2>Personal Information</h2><hr>
+            <p><b>Name:</b> Radhika</p>
+            <p><b>Course:</b> B.Tech CSE</p>
+            <p><b>University:</b> Chitkara University</p>
+            <p><b>Graduation:</b> 2030</p>
+            <br>  <h2>Technical Skills</h2>  <hr><ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Python</li>
+                <li>C Programming</li>
+            </ul><br><h2>My Interests</h2><hr>  <ul>
+                <li>Web Development</li>
+                <li>AI</li>
+                <li>Technology</li>
+            </ul><br>
+        </aside>
+         <!-- RIGHT PROFILE SECTION -->
+        <main class="profile">
+            <img src="c:\Users\hp\Downloads\student.png" width="150" height="150" style="float: right">  <h2>About Me</h2><hr><h3 id="student">Hello! I am Radhika</h3>
+  <p>I am currently pursuing B.Tech in CSE at Chitkara University.  </p><br>
+<p class="highlight">
+                My aim is to improve my technical skills.
+            </p><br><h2>Career Objective</h2>
+            <img src="c:\Users\hp\Downloads\css.jpg" width="200" height="100" style="float: right">
+<hr><p>    My goal is to become a successful software developer.</p><br><h2>Contact Information</h2>
+<hr><form>  <label>Name:</label><br><br>  <input type="text"
+                placeholder="Enter your name">    <br><br>
+  <label>Email:</label><br><br>
+  <input type="email"
+                placeholder="Enter your email">
+
+                <br><br>
+                <label>Message:</label><br><br>
+
+                <textarea rows="3"
+                style="width:100%; padding:12px;"
+                placeholder="Write your message"></textarea>  <br><br></form>  </main>  </div>  <!-- FOOTER -->
+    <footer>
+        Student Profile Webpage | 2026 | All Rights Reserved
+    </footer>
+
+</body>
+</html>

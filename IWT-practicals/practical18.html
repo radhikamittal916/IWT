@@ -1,0 +1,735 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<title>ABC College Website</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+/* BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #cbd5e1;
+    color: #1e293b;
+}
+
+/* EACH PAGE */
+
+.page {
+    width: 210mm;
+    height: 297mm;
+    margin: 15px auto;
+    background: #f1f5f9;
+    padding: 10mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    box-shadow: 0 3px 15px #0003;
+}
+
+/* HEADER */
+
+header {
+    background: #172554;
+    color: white;
+    padding: 22px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+header h1 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+header p {
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #2563eb;
+    padding: 14px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #facc15;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, #2563eb, #7c3aed);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 10px;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+button:hover {
+    background: #172554;
+}
+
+/* COMMON SECTIONS */
+
+.container {
+    padding: 12px 5px;
+}
+
+h2 {
+    color: #1d4ed8;
+    text-align: center;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.description {
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.9;
+    padding: 0 10px;
+}
+
+/* CARDS */
+
+.cards {
+    display: flex;
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    padding: 17px 12px;
+    border-radius: 9px;
+    text-align: center;
+    box-shadow: 0 3px 10px #0002;
+    border-bottom: 4px solid #2563eb;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #2563eb;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* HIGHLIGHTS */
+
+.highlights {
+    background: #dbeafe;
+    padding: 22px 15px;
+    border-radius: 10px;
+}
+
+.stats {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.stat {
+    flex: 1;
+    background: white;
+    text-align: center;
+    padding: 18px 8px;
+    border-radius: 8px;
+}
+
+.stat h3 {
+    color: #2563eb;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.stat p {
+    font-size: 12px;
+}
+
+/* FACILITIES */
+
+.facility {
+    flex: 1;
+    background: white;
+    padding: 20px 12px;
+    border-radius: 9px;
+    text-align: center;
+    border-top: 4px solid #2563eb;
+    box-shadow: 0 3px 10px #0002;
+}
+
+.facility h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.facility p {
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* ADMISSION */
+
+.admission {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.admission h2 {
+    color: white;
+}
+
+.admission p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* CONTACT */
+
+.contact {
+    background: white;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #0002;
+}
+
+.contact label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 7px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 9px;
+    margin-top: 5px;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+    font-family: Arial;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #2563eb;
+}
+
+/* FOOTER */
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 17px;
+    border-radius: 8px;
+}
+
+footer h3 {
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* PAGE 1 AND PAGE 2 PRINT SETTINGS */
+
+@page {
+    size: A4;
+    margin: 0;
+}
+
+@media print {
+
+    html, body {
+        width: 210mm;
+        margin: 0;
+        padding: 0;
+        background: white;
+    }
+
+    .page {
+        width: 210mm;
+        height: 297mm;
+        margin: 0;
+        padding: 10mm;
+        box-shadow: none;
+        overflow: hidden;
+        page-break-after: always;
+        break-after: page;
+    }
+
+    .page:last-child {
+        page-break-after: auto;
+        break-after: auto;
+    }
+
+    * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    button {
+        print-color-adjust: exact;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}
+
+/* RESPONSIVE SCREEN */
+
+@media screen and (max-width: 750px) {
+
+    .page {
+        width: 100%;
+        height: auto;
+        min-height: 100vh;
+        padding: 15px;
+    }
+
+    .cards, .stats {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================================= -->
+<!--             PAGE 1                -->
+<!-- ================================= -->
+
+<div class="page">
+
+<!-- HEADER -->
+
+<header>
+    <h1>ABC COLLEGE OF TECHNOLOGY</h1>
+    <p>Knowledge | Innovation | Excellence</p>
+    <p>Building Future Leaders Through Education</p>
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#highlights">Highlights</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <h2>Welcome to ABC College</h2>
+
+    <p>
+        Building bright futures through quality education,
+        innovation and practical learning.
+    </p>
+
+    <p>
+        Join our college and develop the skills needed
+        to achieve success in your career.
+    </p>
+
+    <button onclick="document.getElementById('courses').scrollIntoView()">
+        Explore Courses
+    </button>
+
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section class="container" id="about">
+
+    <h2>About Our College</h2>
+
+    <p class="description">
+        ABC College of Technology is committed to providing
+        quality education and excellent learning opportunities.
+        Our institution focuses on academic excellence,
+        practical knowledge, innovation and personality development.
+        We provide experienced faculty, modern laboratories
+        and a friendly learning environment to prepare students
+        for successful professional careers.
+    </p>
+
+</section>
+
+<!-- COURSES SECTION -->
+
+<section class="container" id="courses">
+
+    <h2>Our Academic Programs</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>B.Tech CSE</h3>
+            <p>
+                Computer Science and Engineering.
+                Learn programming, artificial intelligence,
+                databases and software development.
+            </p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <h3>B.Tech IT</h3>
+            <p>
+                Information Technology.
+                Learn networking, cybersecurity,
+                cloud computing and modern technologies.
+            </p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <h3>BBA</h3>
+            <p>
+                Business Administration.
+                Learn management, marketing,
+                entrepreneurship and business skills.
+            </p>
+            <button>Read More</button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- COLLEGE HIGHLIGHTS -->
+
+<section class="highlights" id="highlights">
+
+    <h2>Our College Highlights</h2>
+
+    <p class="description">
+        We provide excellent academic and extracurricular
+        opportunities to support overall student development.
+    </p>
+
+    <div class="stats">
+
+        <div class="stat">
+            <h3>5000+</h3>
+            <p>Students</p>
+        </div>
+
+        <div class="stat">
+            <h3>100+</h3>
+            <p>Experienced Faculty</p>
+        </div>
+
+        <div class="stat">
+            <h3>25+</h3>
+            <p>Academic Programs</p>
+        </div>
+
+        <div class="stat">
+            <h3>50+</h3>
+            <p>Modern Labs</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PAGE 1 FOOTER -->
+
+<footer>
+    <h3>ABC College of Technology</h3>
+    <p>Learn Today | Lead Tomorrow</p>
+    <p>Page 1 | Academic Excellence and Innovation</p>
+</footer>
+
+</div>
+
+
+<!-- ================================= -->
+<!--             PAGE 2                -->
+<!-- ================================= -->
+
+<div class="page">
+
+<!-- FACILITIES SECTION -->
+
+<section class="container">
+
+    <h2>Our Campus Facilities</h2>
+
+    <p class="description">
+        Our college provides modern facilities to support
+        academic learning, creativity, physical fitness
+        and overall student development.
+    </p>
+
+    <div class="cards">
+
+        <div class="facility">
+            <h3>Library</h3>
+            <p>
+                A well-equipped library with books,
+                journals, research papers and digital
+                learning resources for students.
+            </p>
+        </div>
+
+        <div class="facility">
+            <h3>Computer Labs</h3>
+            <p>
+                Modern computer laboratories with
+                updated software and practical
+                programming facilities.
+            </p>
+        </div>
+
+        <div class="facility">
+            <h3>Sports Facilities</h3>
+            <p>
+                Indoor and outdoor sports facilities
+                to encourage teamwork, fitness
+                and extracurricular activities.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="container">
+
+    <h2>Why Choose Our College?</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Quality Education</h3>
+            <p>
+                Learn from experienced teachers
+                through structured academic programs
+                and practical sessions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Modern Technology</h3>
+            <p>
+                Gain knowledge of the latest
+                technologies, tools and
+                industry requirements.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Career Development</h3>
+            <p>
+                Develop communication, leadership
+                and professional skills for
+                future career opportunities.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STUDENT ACTIVITIES -->
+
+<section class="container">
+
+    <h2>Student Activities</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Technical Events</h3>
+            <p>
+                Participate in coding competitions,
+                workshops, seminars and technical
+                exhibitions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Cultural Events</h3>
+            <p>
+                Explore creativity through cultural
+                programs, music, dance and
+                college celebrations.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Sports Activities</h3>
+            <p>
+                Develop fitness, discipline,
+                leadership and teamwork
+                through sports competitions.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ADMISSION SECTION -->
+
+<section class="admission">
+
+    <h2>Admissions Open 2026-27</h2>
+
+    <p>
+        Start your educational journey with ABC College
+        of Technology. Explore our academic programs
+        and become part of a learning community.
+    </p>
+
+    <p>
+        Apply today and take the first step
+        towards a successful future.
+    </p>
+
+    <button onclick="document.getElementById('contact').scrollIntoView()">
+        Apply Now
+    </button>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="container" id="contact">
+
+    <div class="contact">
+
+        <h2>Contact Us</h2>
+
+        <p class="description">
+            Have questions about admissions or courses?
+            Send us your details and message.
+        </p>
+
+        <form onsubmit="alert('Message submitted successfully!'); return false;">
+
+            <label for="name">Your Name</label>
+
+            <input type="text" id="name"
+            placeholder="Enter your name" required>
+
+            <label for="email">Your Email</label>
+
+            <input type="email" id="email"
+            placeholder="Enter your email" required>
+
+            <label for="phone">Phone Number</label>
+
+            <input type="tel" id="phone"
+            placeholder="Enter your phone number"
+            pattern="[0-9]{10}" required>
+
+            <label for="message">Your Message</label>
+
+            <textarea id="message" rows="2"
+            placeholder="Enter your message" required></textarea>
+
+            <button type="submit">Submit Message</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- FINAL FOOTER -->
+
+<footer>
+
+    <h3>ABC College of Technology</h3>
+
+    <p>Knowledge | Innovation | Excellence</p>
+
+    <p>Address: Rajpura, Punjab, India</p>
+
+    <p>Email: info@abccollege.edu</p>
+
+    <p>© 2026 ABC College of Technology</p>
+
+    <p>All Rights Reserved</p>
+
+</footer>
+
+</div>
+
+</body>
+</html>

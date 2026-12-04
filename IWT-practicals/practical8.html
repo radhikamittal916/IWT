@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Portal</title>
+</head><body><!-- HEADER -->
+<header id="home">
+    <table width="100%" cellpadding="15">       <tr>
+            <td width="20%" align="center">
+                <h1>🎓 CU PORTAL</h1>
+                <p>Student Information System</p>
+            </td>     <td width="60%" align="center">
+                <h1>COLLEGE STUDENT PORTAL</h1>
+                <h2>Learn | Grow | Achieve</h2>
+                <p>
+                    Welcome to the official college student portal.
+                    Access academic information, courses, events,
+                    student services, and announcements in one place.
+                </p>
+            </td>    <td width="20%" align="center">
+                <h3>Academic Session</h3>
+                <p>2026–2027</p>
+                <button type="button"
+                onclick="location.href='#login'">
+                    Student Login
+                </button>
+            </td>
+        </tr>    </table>    <hr></header><!-- NAVIGATION MENU -->
+<nav>
+    <h2 align="center">MAIN NAVIGATION MENU</h2><table width="100%" cellpadding="12">
+        <tr align="center">
+            <td><a href="#home">Home</a></td>
+            <td><a href="#courses">Courses</a></td>
+            <td><a href="#registration">Registration</a></td>
+            <td><a href="#feedback">Feedback</a></td>
+            <td><a href="#contact">Contact</a></td> </tr>
+    </table>   <hr></nav><!-- MAIN CONTENT -->
+<main><!-- ABOUT SECTION -->
+<section id="about">
+    <table width="100%" cellpadding="20">
+        <tr>     <td width="65%">
+                <h2>Welcome to Our College Portal</h2>   <p>
+                    Our college student portal is designed to provide
+                    students with easy access to academic information,
+                    learning resources, announcements, and campus services.
+                </p> <p>
+                    Students can explore courses, check examination
+                    information, review assignments, participate in
+                    events, and communicate with the college administration.
+                </p>   <p>
+                    This portal helps students stay organized, improve
+                    their academic performance, and make the most of
+                    their college experience.
+                </p>   <p>
+                    <button type="button"
+                    onclick="location.href='#courses'">
+                        Explore Courses
+                    </button><button type="button"
+                    onclick="location.href='#dashboard'">
+                        Open Dashboard
+                    </button>    </p>
+            </td>  <td width="35%" align="center">
+                <h2>Our Mission</h2>
+                <p>Provide quality education and learning resources.</p>
+                <p>Encourage innovation and creativity.</p>
+                <p>Develop technical and communication skills.</p>
+                <p>Support students throughout their academic journey.</p>
+            </td>    </tr>
+    </table></section>
+<hr><!-- COURSES SECTION -->
+<section id="courses">
+    <h2 align="center">ACADEMIC PROGRAMS</h2>   <p align="center">
+        Explore the available courses and their general descriptions.
+    </p>
+  <table width="100%" border="1" cellpadding="15">
+        <thead>    <tr>
+                <th>Course Name</th>
+                <th>Course Description</th>
+                <th>Duration</th>
+                <th>Eligibility</th>
+                <th>Action</th>
+            </tr>    </thead>      <tbody>  <tr>
+                <td>B.Tech in Computer Science</td>  <td>
+                    Programming, web development, databases,
+                    artificial intelligence, and computer networks.
+                </td>  <td>4 Years</td>
+                <td>As per college admission rules</td>    <td>
+                    <button type="button"
+                    onclick="location.href='#registration'">
+                        Register
+                    </button>    </td>    </tr>        <tr>
+                <td>Bachelor of Business Administration</td>       <td>
+                    Business management, marketing, leadership,
+                    and entrepreneurship.  </td>
+                <td>As per program rules</td>
+                <td>As per college admission rules</td>
+                <td><button type="button"
+                    onclick="location.href='#registration'">
+                        Register
+                    </button>    </td>      </tr>    <tr>
+        </tbody>    </table>
+</section><hr>
+<!-- REGISTRATION FORM -->
+<section id="registration">
+    <h2 align="center">NEW STUDENT REGISTRATION</h2>  <p align="center">
+        Complete the form below to provide your registration details.
+        Fields marked with * are compulsory.
+    </p>  <form action="#" method="post">
+  <fieldset>
+            <legend>Personal Information</legend>      <table width="100%" cellpadding="12">    <tr>
+                    <td width="25%">
+                        <label for="fullname">Full Name: *</label>
+                    </td>
+                    <td width="25%">
+                        <input type="text" id="fullname"
+                        name="fullname" minlength="2"
+                        maxlength="60" required>
+                    </td>  <td width="25%">
+                        <label for="dob">Date of Birth: *</label>
+                    </td>
+                    <td width="25%">
+                        <input type="date" id="dob"
+                        name="dob" required>
+                    </td>      </tr>    <tr>    <td>
+                        <label for="reg-email">Email Address: *</label>
+                    </td>      <td>
+                        <input type="email" id="reg-email"
+                        name="email" required>
+                    </td><td>
+                        <label for="phone">Mobile Number: *</label>
+                    </td>    <td>
+                        <input type="tel" id="phone"
+                        name="phone" pattern="[6-9][0-9]{9}"
+                        maxlength="10"
+                        title="Enter a valid 10-digit Indian mobile number"
+                        required>
+                    </td>      </tr><tr>
+                    <td>Gender:</td>
+                    <td colspan="3">
+                        <input type="radio" id="male"
+                        name="gender" value="Male" required>
+                        <label for="male">Male</label>    <input type="radio" id="female"
+                        name="gender" value="Female">
+                        <label for="female">Female</label>
+
+                        <input type="radio" id="other"
+                        name="gender" value="Other">
+                        <label for="other">Other</label>
+
+                        <input type="radio" id="undisclosed"
+                        name="gender" value="Prefer not to say">
+                        <label for="undisclosed">Prefer not to say</label>
+                    </td>    </tr>       <tr>
+                    <td>
+                        <label for="address">Residential Address: *</label>
+                    </td>
+                    <td colspan="3">
+                        <textarea id="address" name="address"
+                        rows="3" cols="60" minlength="10"
+                        maxlength="200" required></textarea>
+                    </td>    </tr>
+            </table>  </fieldset>      <br>    <fieldset>
+            <legend>Academic Information</legend>
+  <table width="100%" cellpadding="12">
+                <tr>
+                    <td width="25%">
+                        <label for="course-choice">Select Course: *</label>
+                    </td>
+                    <td width="25%">
+                        <select id="course-choice" name="course" required>
+                            <option value="">-- Select Course --</option>
+                            <option value="BTech CSE">B.Tech CSE</option>
+                            <option value="BTech IT">B.Tech IT</option>
+                            <option value="BCA">BCA</option>
+                            <option value="BBA">BBA</option>
+                            <option value="BSc">B.Sc.</option>
+                        </select>
+                    </td><td width="25%">
+                        <label for="year">Joining Year: *</label>
+                    </td>
+                    <td width="25%">
+                        <input type="number" id="year"
+                        name="year" min="2026" max="2027"
+                        step="1" required>
+                    </td>
+                </tr><tr>
+                    <td>Areas of Interest:</td>
+                    <td colspan="3">
+                        <input type="checkbox" id="coding"
+                        name="interest" value="Coding">
+                        <label for="coding">Coding</label>    <input type="checkbox" id="sports"
+                        name="interest" value="Sports">
+                        <label for="sports">Sports</label>    <input type="checkbox" id="music"
+                        name="interest" value="Music">
+                        <label for="music">Music</label>    <input type="checkbox" id="reading"
+                        name="interest" value="Reading">
+                        <label for="reading">Reading</label>
+                    </td>      </tr>        <tr>
+                    <td>
+                        <label for="additional">Additional Information:</label>
+                    </td>    <td colspan="3">
+                        <textarea id="additional" name="additional"
+                        rows="4" cols="60" maxlength="300"
+                        placeholder="Enter additional information"></textarea>
+                    </td>  </tr> <tr>
+                    <td>Declaration: *</td>
+                    <td colspan="3">
+                        <input type="checkbox" id="agreement"
+                        name="agreement" required>
+                        <label for="agreement">
+                            I confirm that the information provided
+                            is correct.
+                        </label>    </td>    </tr>    <tr>
+                    <td></td>
+                    <td colspan="3">
+                        <button type="submit">Submit Registration</button>
+                        <button type="reset">Reset Form</button>
+                    </td>  </tr>
+            </table>
+        </fieldset>
+    </form>    <p align="center">
+        Registration information: Please review your details
+        before submitting the form.
+    </p></section><hr><!-- FEEDBACK SECTION -->
+<section id="feedback">
+    <h2 align="center">STUDENT FEEDBACK AND SUGGESTIONS</h2>    <p align="center">
+        Your feedback helps us improve the portal and student services.
+    </p>    <form action="#" method="post">
+        <fieldset>
+            <legend>Feedback Form</legend>     <table width="100%" cellpadding="12">
+                <tr>
+                    <td width="35%">
+                        <label for="feedback-name">Your Name: *</label>
+                    </td>
+                    <td width="65%">
+                        <input type="text" id="feedback-name"
+                        name="feedback_name" required>
+                    </td>    </tr><tr>
+                    <td>
+                        <label for="feedback-email">Email Address: *</label>
+                    </td>  <td>
+                        <input type="email" id="feedback-email"
+                        name="feedback_email" required>
+                    </td>
+                </tr>    <tr>
+                    <td>
+                        <label for="rating">Rate Your Experience: *</label>
+                    </td>  <td>
+                        <select id="rating" name="rating" required>
+                            <option value="">-- Select Rating --</option>
+                            <option value="5">Excellent - 5</option>
+                            <option value="4">Very Good - 4</option>
+                            <option value="3">Good - 3</option>
+                            <option value="2">Average - 2</option>
+                            <option value="1">Needs Improvement - 1</option>
+                        </select>
+                    </td>        </tr>    <tr>
+                    <td>
+                        <label for="comments">Your Suggestions: *</label>
+                    </td>    <td>
+                        <textarea id="comments" name="comments"
+                        rows="5" cols="60" minlength="10"
+                        maxlength="500" required></textarea>
+                    </td>
+                </tr><tr>
+                    <td></td>
+                    <td>
+                        <button type="submit">Submit Feedback</button>
+                        <button type="reset">Clear Feedback</button>
+                    </td>
+                </tr>      </table>  </fieldset>
+    </form>    <p align="center">
+        <strong>Thank you!</strong>
+        We appreciate your time and suggestions.
+    </p>
+</section><hr>
+<!-- CONTACT SECTION -->
+<section id="contact">
+    <h2 align="center">CONTACT AND STUDENT SUPPORT</h2>
+
+    <table width="100%" border="1" cellpadding="18">
+        <tr>
+            <td width="33%" align="center">
+                <h3>Admissions Office</h3>
+                <p>Email: admissions@example.com</p>
+                <button type="button"
+                onclick="location.href='mailto:admissions@example.com'">
+                    Contact Admissions
+                </button>  </td>    </tr>
+    </table>    <p align="center">
+        <a href="#home">Back to Top ↑</a>
+    </p>
+</section></main>
+<!-- FOOTER -->
+<footer>
+    <hr>    <table width="100%" cellpadding="15">
+          </tr>
+    </table>  <hr>  <p align="center">
+        &copy; 2026 College Student Portal. All Rights Reserved.
+    </p></footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
