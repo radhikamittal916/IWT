@@ -1,0 +1,43 @@
+EXPERIMENT NO. 18
+Title: Bootstrap Grid System and Utility Classes
+
+AIM:
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+INFORMATION ABOUT THE CODE:
+This experiment demonstrates how to create a structured and responsive webpage layout using the Bootstrap framework. The visible program includes the HTML document structure, page title "Student Portal", character encoding, viewport settings, and a Bootstrap 5.3.3 CSS stylesheet link.
+
+1. HTML Document Structure:
+   The <!DOCTYPE html> declaration identifies the document as HTML5. The <html lang="en"> element specifies that the page language is English. The <head> section contains page information and external resources.
+
+2. Page Title:
+   The <title>Student Portal</title> element sets the title displayed in the browser tab.
+
+3. Character Encoding:
+   The meta charset="UTF-8" declaration allows the webpage to display a wide range of characters correctly.
+
+4. Viewport Setting:
+   The viewport meta tag sets the page width to the device width and the initial zoom level to 1. This helps the page display properly on mobile devices.
+
+5. Bootstrap CSS:
+   The visible link loads Bootstrap version 5.3.3 from jsDelivr. Bootstrap provides predefined CSS classes and a responsive grid system that can be used to arrange webpage content.
+
+6. Bootstrap Grid System:
+   Bootstrap layouts commonly use containers, rows, and columns. A container holds the content, a row groups columns, and column classes control how much horizontal space each section occupies at different screen sizes.
+
+7. Utility Classes:
+   Bootstrap utility classes provide ready-made styling for common tasks such as spacing, text alignment, colours, backgrounds, display, and sizing. They help style elements without writing separate CSS rules for every change.
+
+IMPORTANT CONCEPTS:
+- Bootstrap 5.3.3
+- Responsive webpage layout
+- Container, row, and column
+- Grid column classes
+- Spacing and alignment utility classes
+- Viewport meta tag
+
+CONCLUSION:
+This experiment introduces the use of Bootstrap's grid system and utility classes to develop a responsive and well-organized webpage layout.
+
+SOURCE NOTE:
+The uploaded screenshot shows the experiment title, aim, and the beginning of the HTML program. The remaining program is not visible in the screenshot, so this explanation covers only the visible code and the Bootstrap concepts explicitly named in the aim. It does not claim to describe unseen program sections.

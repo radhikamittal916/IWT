@@ -1,0 +1,50 @@
+EXPERIMENT NO. 19
+Title: Student Portal Interface Using Bootstrap Components
+
+AIM:
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+INFORMATION ABOUT THE CODE:
+This experiment focuses on creating a student portal webpage using Bootstrap components. The aim is to organize the portal content and make the interface responsive across different screen sizes.
+
+1. HTML5 Document:
+   The <!DOCTYPE html> declaration specifies that the document uses HTML5. The <html lang="en"> element sets the language of the webpage to English.
+
+2. Character Encoding:
+   The meta charset="UTF-8" tag defines the character encoding and helps the browser display text and symbols correctly.
+
+3. Viewport Meta Tag:
+   The viewport meta tag sets the webpage width to the device width and the initial scale to 1.0. This supports responsive display on mobile phones and other devices.
+
+4. Page Title:
+   The <title>Student Portal</title> element sets the title shown in the browser tab.
+
+5. Bootstrap Navbar:
+   A Bootstrap Navbar provides the main navigation area of the portal. It can contain the portal name, navigation links, and a responsive menu that adapts to smaller screens.
+
+6. Responsive Navigation:
+   Responsive navigation allows links to fit different screen sizes. Bootstrap navbar classes can collapse the navigation menu on smaller devices.
+
+7. Forms and Buttons:
+   Forms allow students to enter information, while buttons provide actions such as submitting or resetting form details. Bootstrap form and button classes help keep these controls consistent.
+
+8. Cards:
+   Bootstrap cards organize related information into separate sections. A student portal can use cards to display notices, course details, announcements, or other portal information.
+
+9. Grid Components:
+   Bootstrap's grid system arranges content in rows and columns. It helps create layouts that adjust to different screen widths.
+
+IMPORTANT CONCEPTS:
+- HTML5 document structure
+- Bootstrap Navbar
+- Responsive navigation
+- Bootstrap forms and buttons
+- Bootstrap cards
+- Bootstrap grid system
+- Responsive webpage design
+
+CONCLUSION:
+This experiment demonstrates how Bootstrap components can be combined to build an organized and responsive student portal interface.
+
+SOURCE NOTE:
+The uploaded screenshot shows the experiment number, aim, and the beginning of the HTML program, including the character encoding, viewport meta tag, and page title. The remaining program is not visible. The component explanations above follow the components explicitly listed in the aim and do not claim to describe unseen code lines.

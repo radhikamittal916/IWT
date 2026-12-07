@@ -1,0 +1,38 @@
+EXPERIMENT NO. 17
+Title: CSS Transform and Animation
+
+AIM:
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+INFORMATION ABOUT THE CODE:
+This experiment demonstrates how CSS can be used to make webpage elements interactive and visually attractive.
+
+1. CSS Transforms:
+   The transform property changes the appearance or position of an element. Common transform functions include:
+   - translate(): moves an element horizontally or vertically.
+   - rotate(): rotates an element.
+   - scale(): increases or decreases an element's size.
+   - skew(): slants an element.
+
+2. CSS Transitions:
+   The transition property makes changes happen smoothly over a specified duration. It can be used with hover effects on buttons, images, and cards.
+
+3. CSS Keyframe Animations:
+   The @keyframes rule defines the stages of an animation. The animation property applies the animation to an element and controls details such as its duration, delay, and repetition.
+
+4. Application in the webpage:
+   These effects can be applied to images, buttons, cards, and other interface elements. For example, a card may become slightly larger when the pointer moves over it, a button may change its background colour smoothly, and an image may rotate or move.
+
+IMPORTANT CSS PROPERTIES:
+- transform
+- transition
+- @keyframes
+- animation
+- animation-duration
+- animation-iteration-count
+- :hover
+
+CONCLUSION:
+The experiment helps in understanding CSS transforms, transitions, and keyframe animations and how they improve the appearance and user interaction of a webpage.
+
+Note: This text file is prepared from the Experiment 17 aim and title visible in the supplied screenshot. The complete program was not visible, so the explanation describes the concepts named in the aim rather than claiming to document every line of the original code.

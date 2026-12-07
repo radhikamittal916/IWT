@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head><body><header>
+    <h1 align="center">STUDENT REGISTRATION PORTAL</h1>
+    <hr>
+</header><main><form> <fieldset>
+        <legend><h3>1. Personal Information</h3></legend>  <table width="100%" cellpadding="8">
+            <tr>
+                <td width="25%">
+                    <label for="fname">First Name:</label>
+                </td>
+                <td width="25%">
+                    <input type="text" id="fname" name="fname"
+                    placeholder="Enter First Name"
+                    pattern="[A-Za-z ]{2,30}"
+                    minlength="2" maxlength="30" required>
+                </td>
+            <td width="25%">
+                    <label for="lname">Last Name:</label>
+                </td>
+                <td width="25%">
+                    <input type="text" id="lname" name="lname"
+                    placeholder="Enter last name"
+                    pattern="[A-Za-z ]{2,30}"
+                    minlength="2" maxlength="30" required>
+                </td>
+                </tr><tr>
+                <td><label for="dob">Date of Birth:</label></td>
+                <td>
+                    <input type="date" id="dob" name="dob"
+                    min="1990-01-01" max="2010-12-31" required>
+                </td><td>Gender:</td>
+                <td>
+                    <input type="radio" id="male" name="gender"
+                    value="Male" required>
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender"
+                    value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender"
+                    value="Other">
+                    <label for="other">Other</label>
+                </td>
+            </tr><tr>
+                <td><label for="email">Email Address:</label></td>
+                <td>
+                    <input type="email" id="email" name="email"
+                    placeholder="student@example.com"
+                    maxlength="100" required>
+                </td><td><label for="phone">Mobile Number:</label></td>
+                <td>
+                    <input type="tel" id="phone" name="phone"
+                    placeholder="10-digit mobile number"
+                    pattern="[6-9][0-9]{9}"
+                    minlength="10" maxlength="10"
+                    title="Enter a valid 10-digit Indian mobile number"
+                    required>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="password">Create Password:</label></td>
+                <td>
+                    <input type="password" id="password" name="password"
+                    placeholder="Create a strong password"
+                    pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{8,20}"
+                    minlength="8" maxlength="20"
+                    title="Use 8-20 characters with uppercase, lowercase, number and special character"
+                    required>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="address">Residential Address:</label></td>
+                <td colspan="3">
+                    <textarea id="address" name="address"
+                    rows="3" cols="60" minlength="10"
+                    maxlength="200" placeholder="Enter full address"
+                    required></textarea>
+                </td>
+            </tr>
+
+            <tr>
+            </tr>
+        </table>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend><h3>2. Academic Information</h3></legend>
+
+        <table width="100%" cellpadding="8">
+            <tr>
+                <td width="25%">
+                    <label for="course">Select Course:</label>
+                </td>
+                <td width="25%">
+                    <select id="course" name="course" required>
+                        <option value="">-- Select Course --</option>
+                        <option value="BTech CSE">B.Tech CSE</option>
+                        <option value="BTech IT">B.Tech IT</option>
+                        <option value="MCA">MCA</option>
+                    </select>
+                </td>
+
+                <td width="25%">
+                    <label for="semester">Semester:</label>
+                </td>
+                <td width="25%">
+                    <input type="number" id="semester" name="semester"
+                    min="1" max="8" step="1" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="board">Previous Board:</label></td>
+                <td>
+                    <select id="board" name="board" required>
+                        <option value="">-- Select Board --</option>
+                        <option value="CBSE">CBSE</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </td>
+                <td><label for="passing">Passing Year:</label></td>
+                <td>
+                    <input type="number" id="passing" name="passing"
+                    min="2000" max="2026" step="1" required>
+                </td>
+            </tr><tr>
+            </tr>
+        </table>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend><h3>3. Skills and Interests</h3></legend>
+
+        <table width="100%" cellpadding="8">
+            <tr>
+                <table width="100%" cellpadding="8">
+            <tr>
+                <td width="25%">Programming Languages:</td>
+                <td>
+                    <input type="checkbox" id="c" name="skills" value="C">
+                    <label for="c">C</label>
+
+                    <input type="checkbox" id="cpp" name="skills" value="C++">
+                    <label for="cpp">C++</label>
+
+                    <input type="checkbox" id="java" name="skills" value="Java">
+                    <label for="java">Java</label>
+
+                    <input type="checkbox" id="python" name="skills" value="Python">
+                    <label for="python">Python</label>
+ <td><label for="hobby">Hobbies:</label></td>
+                <td>
+                    <select id="hobby" name="hobby" multiple size="4">
+                        <option value="Reading">Reading</option>
+                        <option value="Sports">Sports</option>
+                        <option value="Coding">Coding</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+            <tr>
+                <td>Declaration:</td>
+                <td colspan="3">
+                    <input type="checkbox" id="declaration"
+                    name="declaration" value="accepted" required>
+                    <label for="declaration">
+                        I declare that all the information provided
+                        above is correct and complete.
+                    </label>
+                </td>
+            </tr>
+        </table>
+    </fieldset>
+
+    <br>
+
+    <div align="center">
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Reset Form</button>
+    </div></form></main><footer>
+    <hr>
+    <h3 align="center">Student Registration Portal</h3>
+    <p align="center">&copy; 2026 College Admission Department</p>
+</footer></body>
+</html>
+
+
+
+
+

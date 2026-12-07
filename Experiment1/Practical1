@@ -1,0 +1,145 @@
+Experiment No.1
+
+Aim:
+
+Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Introduction
+
+A client requests data or a service; a server, which is centrally located and always listening for connections, receives that request, processes it, and returns a response. This request-response exchange is the foundation of the World Wide Web and almost every networked application.
+
+A. Client-Server Architecture
+
+Client: A device or program (browser, mobile app) that sends requests to a server and displays the result. It handles presentation but relies on the server for data or processing.
+
+Server: An always-on computer/program that listens for requests, processes them (e.g., queries a database, runs logic), and returns an appropriate response.
+
+Client Server Architecture
+
+Key technologies Involved:
+ Here are some of the technologies that enable this communication:
+ HTTP/HTTPS: The most common protocol used by browsers and web servers for communication.
+
+ DNS (Domain Name System): Translates human-friendly domain names (like algomaster.io) into server IP addresses. 
+
+TCP/IP: The underlying protocol that ensures data packets are delivered reliably between client and server. 
+
+Ports: Servers listen on specific ports (like 80 for HTTP or 443 for HTTPS) to accept requests.
+
+ B. Types of Client-Server Architectures  : 
+Client-server systems can vary significantly in complexity based on how many layers (or "tiers") are involved in processing and delivering data. 
+
+Let’s explore the most common models from the simplest one-tier setup to sophisticated, multi-tiered architectures used in large-scale applications. 
+
+1-Tier Architecture (Monolithic Model) 
+In 1-tier architecture, everything—the user interface, business logic, and data storage— resides in a single layer. All operations are handled on the same machine or within the same application.
+
+ Example Use Cases:
+ Microsoft Excel
+ Personal finance tools that store and compute everything locally
+
+ Pros:
+
+Simple to build and deploy
+
+No network communication overhead
+
+Cons:
+
+Not scalable
+
+No separation of concerns
+
+Unsuitable for multi-user environments
+
+Best suited for small, standalone, offline applications
+
+2-Tier Architecture
+
+In a 2-tier architecture, the system is split into two parts:
+
+The client, which handles the presentation layer (UI)
+
+The server, which handles both the business logic and data storage.
+
+In a two-tier architecture, the client directly communicates with the server to send requests and receive responses. The server runs the logic and interacts with
+
+Example Use Case: 
+A desktop application that connects directly to a central database to retrieve and display data.
+
+ Pros: 
+  Simple and fast for a small number of users 
+  Easy to implement
+
+ Cons: 
+Poor scalability as more clients are added 
+Performance bottlenecks on the server 
+Difficult to update logic across different clients
+ Suitable for internal tools or apps with a small user base and limited traffic.
+
+ 3-Tier Architecture
+ The 3-tier architecture introduces a dedicated Application Layer (also called the business  logic layer) between the client and the data server
+.
+ This creates a clear separation of concerns and is the most commonly used architecture for  modern web and enterprise applications.
+
+ Client (Presentation Layer): The front-end interface users interact with (eg, a browser or mobile app).
+
+Application Server (Logic Layer): Processes client requests, applies business rules, and interacts with the database.
+
+Database Server (Data Layer): Handies storage, retrieval, and management of data
+
+Example: A web application where the client (browser) interacts with a web server (application
+
+server) that then queries a database server to retrieve data.
+
+Pros:
+
+Better scalability and maintainability
+
+Logic is centralized, so clients are lightweight
+
+Improved security and abstraction
+
+Cons:
+
+More complex than 1-or 2-ter setups
+
+Slightly increased latency if layers aren't optimized
+
+Ideal for web apps, SaaS products and large internal tools.
+
+C. HTTP Request-Response Cycle
+
+HTTP (Hypertext Transfer Protocolj govems how the browser and server exchange messages. A request carnes a Method (GET, POST, etc.), a URL, Headers and an optional Rody, a resperse camos a Status Code (eg, 200 OK, 404 Not Found), Headers and a body
+D. Procedure to Observe HTTP Traffic using Browser Dev Tools:
+
+1. Open the browser and navigate to any website. 2. Press F12 (or Ctrl+Shift+1) to open Developer Tools. 3. Click the "Network" tab and ensure recording is on. 4.
+
+Reload the page (Ctrl+R) to capture all requests. 5. Click any request row to inspect its Headers, Preview, Response and Timing tabs. 6. Note the Request Method, Status Code, Request/Response Headers, and Response body for analysis.
+
+Request URL
+
+Request Method
+
+Status Code
+
+Request Headers
+
+GET
+
+Observed value (Example)
+
+https://www.example.com/index.html
+
+Field
+
+200 OK
+
+Content-type: text/html,content-length, Server, Date
+
+
+
+
+
+
+

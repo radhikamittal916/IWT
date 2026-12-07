@@ -1,0 +1,332 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #dbe2ea;
+    color: #222;
+}
+
+/* A4 Page Layout */
+.page {
+    width: 210mm;
+    height: 297mm;
+    margin: 15px auto;
+    padding: 10mm;
+    background: white;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+}
+
+/* Navigation */
+header {
+    background: #101c3b;
+    padding: 17px 22px;
+    border-radius: 5px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 23px;
+}
+
+.logo span,
+footer span {
+    color: #ffb703;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 17px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+/* Hero */
+.hero {
+    min-height: 225px;
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1200")
+        center/cover;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.hero-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 430px;
+}
+
+.tag {
+    color: #e99a00;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 17px;
+    padding: 10px 22px;
+    background: #ffb703;
+    color: #101c3b;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* About */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 12px 5px;
+}
+
+.about-image {
+    width: 42%;
+}
+
+.about-image img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2,
+.section-heading h2 {
+    color: #101c3b;
+    font-size: 23px;
+    margin: 8px 0;
+}
+
+.about-content p:not(.tag) {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 7px;
+}
+
+/* Events */
+.events {
+    padding: 10px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.section-heading > p:last-child {
+    font-size: 13px;
+    color: #555;
+}
+
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.event-card {
+    background: #f3f5f9;
+    border-radius: 7px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.event-card img {
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 12px;
+}
+
+.card-content h3 {
+    color: #101c3b;
+    margin-bottom: 7px;
+    font-size: 16px;
+}
+
+.card-content p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Gallery */
+.gallery {
+    padding: 15px 0;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+/* Festival Information */
+.info {
+    padding: 20px 0;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.info-box {
+    background: #101c3b;
+    color: white;
+    padding: 25px 10px;
+    text-align: center;
+    border-radius: 7px;
+}
+
+.info-box h3 {
+    color: #ffb703;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.info-box p {
+    font-size: 13px;
+}
+
+/* Highlights */
+.highlights {
+    background: #f0f3f8;
+    padding: 22px;
+    border-radius: 7px;
+}
+
+.highlights h2 {
+    color: #101c3b;
+    text-align: center;
+    margin-bottom: 18px;
+    font-size: 22px;
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    text-align: center;
+}
+
+.highlight-grid h3 {
+    color: #d88900;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.highlight-grid p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    background: #101c3b;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    border-radius: 6px;
+    line-height: 1.8;
+    margin-top: auto;
+}
+
+footer h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 12px;
+}
+
+.copyright {
+    border-top: 1px solid #52607c;
+    padding-top: 10px;
+    margin-top: 12px;
+}
+
+.page-number {
+    text-align: right;
+    color: #777;
+    font-size: 10px;
+    margin-top: auto;
+}
+
+/* Print Settings */
+@page {
+    size: A4;
+    margin: 0;
+}
+
+@media print {
+    body {
+        background: white;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .page {
+        width: 210mm;
+        height: 297mm;
+        margin: 0;
+        box-shadow: none;
+        page-break-after: always;
+        break-after: page;
+    }
+
+    .page:last-child {
+        page-break-after: auto;
+        break-after: auto;
+    }
+}

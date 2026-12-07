@@ -1,0 +1,13 @@
+PRACTICAL 16: CSS TRANSFORM AND ANIMATION
+
+AIM
+To develop a website using CSS transforms, transitions and keyframe animations to create animated buttons, cards and other interface elements.
+
+INFORMATION ABOUT THE CODE
+The page uses internal CSS to style a multi-section website with a header, navigation bar, hero area, service or feature cards and footer. The transform property changes an element's position, size or angle. Transitions make property changes smoother, while @keyframes defines animations that run over time. Hover effects, positioning, shadows and flex layouts add interaction and visual structure.
+
+MAIN HTML/CSS CONCEPTS USED
+<a>, <button>, <div>, <footer>, <form>, <h1>, <h2>, <h3>, <header>, <img>, <input>, <nav>, <p>, <section>, <textarea>.
+
+NOTE
+This note describes the code in the matching Practical16.html file.

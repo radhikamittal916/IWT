@@ -1,0 +1,11 @@
+CSS FILE: 11-style.css
+
+PURPOSE
+This is the external stylesheet linked by Practical11.html. It contains CSS rules that control the visual appearance of the CSS Styling Demonstration webpage.
+
+INFORMATION ABOUT THE CODE
+The universal selector applies box-sizing: border-box to elements. The body rule sets the font, page background, text colour, margin, padding and base font size. Rules for header, main and section control the layout and spacing. Class selectors such as .color-box and colour classes style specific groups of elements. Flexbox is used to place colour boxes side by side and distribute available space.
+
+MAIN CONCEPTS
+External CSS, universal selector, element selectors, class selectors, box model, colours, typography, padding, margin, borders, border-radius and Flexbox.
+

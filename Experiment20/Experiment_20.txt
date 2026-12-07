@@ -1,0 +1,41 @@
+EXPERIMENT NO. 20
+Title: Debugging and Validation of HTML and CSS Code
+
+AIM:
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+INFORMATION ABOUT THE CODE:
+This experiment focuses on finding and correcting errors in an existing college website. It uses browser inspection tools and code validation to improve the webpage's structure, appearance, and functionality.
+
+1. HTML5:
+   HTML5 is used to structure the content of the college website. HTML errors may include missing or incorrectly placed tags, unclosed elements, invalid attributes, or incorrect links.
+
+2. CSS3:
+   CSS3 is used to control the layout and appearance of webpage elements. CSS errors may cause incorrect alignment, spacing, sizing, colours, or other display problems.
+
+3. Browser Developer Tools:
+   Browser Developer Tools help inspect webpage elements and investigate layout or styling issues. The Elements panel can be used to inspect HTML and CSS, while the Console can show errors and warnings that may help identify problems.
+
+4. Correcting Alignment:
+   CSS properties such as margin, padding, display, width, and alignment properties can be checked and corrected to make webpage elements appear in the intended positions.
+
+5. Fixing Links:
+   Links should use the correct <a> element and a valid href attribute. The destination should be checked to ensure that the link opens the intended page or section.
+
+6. HTML and CSS Validation:
+   After correcting the code, validate the HTML and CSS to identify remaining syntax or standards-related errors. Validation helps improve code quality and browser compatibility.
+
+IMPORTANT CONCEPTS:
+- HTML5 structure
+- CSS3 styling and layout
+- Browser Developer Tools
+- Elements panel and Console
+- Debugging alignment issues
+- Correcting hyperlinks
+- HTML and CSS validation
+
+CONCLUSION:
+This experiment develops the ability to inspect, debug, and correct HTML and CSS errors in a college website. It also highlights the importance of validating code after making corrections.
+
+SOURCE NOTE:
+The uploaded screenshot contains the experiment number, complete aim, and the heading "Program", but it does not show the actual program code. The explanation is therefore based on the tasks and tools named in the aim; it does not describe specific errors or fixes from the unseen program.

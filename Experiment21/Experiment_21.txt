@@ -1,0 +1,41 @@
+EXPERIMENT NO. 21
+Title: Cross-Browser Testing and Optimization of a Responsive College Event Webpage
+
+AIM:
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+INFORMATION ABOUT THE CODE:
+This experiment focuses on testing a responsive college event webpage in different browsers and on different screen sizes. It also involves finding compatibility problems and optimizing resources so that the webpage loads more efficiently.
+
+1. Responsive Webpage:
+   A responsive webpage adjusts its layout according to the screen size and device. Testing at different screen widths helps identify layout problems on mobile phones, tablets, and desktop computers.
+
+2. Cross-Browser Testing:
+   The webpage should be checked in different web browsers to find differences in how its HTML, CSS, images, and media resources are displayed. Any compatibility issues should be identified and corrected.
+
+3. Image Optimization:
+   Images can affect webpage loading time. Optimizing images includes choosing suitable dimensions and file formats and reducing unnecessary file size while maintaining acceptable visual quality.
+
+4. CSS Optimization:
+   CSS files control the webpage's appearance and layout. Reviewing and optimizing CSS resources can reduce unnecessary code and help the browser load and render the page more efficiently.
+
+5. Media Resource Optimization:
+   Media resources should be checked to ensure that they are suitable for the webpage and do not unnecessarily slow down loading. Efficient resource handling can improve the overall user experience.
+
+6. Performance Testing:
+   After making changes, test the webpage again on different browsers and screen sizes. Compare the display and loading behaviour to check whether the identified issues have been improved.
+
+IMPORTANT CONCEPTS:
+- Responsive webpage testing
+- Cross-browser compatibility
+- Screen-size testing
+- Image optimization
+- CSS resource optimization
+- Media resource optimization
+- Webpage loading performance
+
+CONCLUSION:
+This experiment explains how to test a responsive college event webpage across browsers and screen sizes, identify compatibility issues, and optimize images, CSS, and media resources to improve loading performance.
+
+SOURCE NOTE:
+The uploaded screenshot shows the experiment number, complete aim, and the beginning of the HTML program. The rest of the program is not visible. This explanation follows the tasks stated in the aim and does not claim to describe unseen code lines.
